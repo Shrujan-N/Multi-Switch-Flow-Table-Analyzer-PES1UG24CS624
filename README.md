@@ -112,5 +112,3 @@ The following screenshots serve as logs and proof of execution, demonstrating th
 - **Terminal A (Left):** Shows the corresponding analyzer output. Compared to the ping test, the `byte_count` is significantly higher and increases much more rapidly between reports. This correctly reflects the high-volume nature of `iperf` traffic and demonstrates the analyzer's ability to measure and interpret basic throughput metrics.
 
 ![High-Volume Analysis with iPerf](screenshots/high_volume_iperf.png)
-
-```
